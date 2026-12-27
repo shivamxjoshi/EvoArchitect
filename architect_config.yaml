@@ -1,0 +1,29 @@
+evocore_repo: shivamxjoshi/EvoCore
+evocore_raw_base: https://raw.githubusercontent.com/shivamxjoshi/EvoCore/main
+evocore_local_path: ../EvoCore
+request_timeout_seconds: 20
+retry:
+  attempts: 2
+  base_delay_seconds: 0.25
+llm_providers:
+  - name: gemini
+    env_key: GEMINI_API_KEY
+    endpoint: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions
+    model: gemini-2.5-flash-lite
+  - name: openrouter
+    env_key: OPENROUTER_API_KEY
+    endpoint: https://openrouter.ai/api/v1/chat/completions
+    model: meta-llama/llama-3.3-70b-instruct:free
+    discover_free_models: true
+  - name: groq
+    env_key: GROQ_API_KEY
+    endpoint: https://api.groq.com/openai/v1/chat/completions
+    model: llama-3.3-70b-versatile
+  - name: ollama
+    endpoint: http://localhost:11434/v1/chat/completions
+    model: llama3.2
+    base_url_env: OLLAMA_BASE_URL
+  - name: deterministic_fallback
+    model: offline-rules
+metrics_path: metrics/router_telemetry.json
+strategy_path: strategy

@@ -1,0 +1,17 @@
+{
+  "requests": [
+    {
+      "attempts": 2,
+      "elapsed_seconds": 0.0004,
+      "outcome": "error",
+      "provider": "ollama",
+      "timestamp": "2026-12-27T21:57:37Z"
+    },
+    {
+      "attempts": 1,
+      "outcome": "ok",
+      "provider": "deterministic_fallback",
+      "timestamp": "2026-12-27T21:57:37Z"
+    }
+  ]
+}

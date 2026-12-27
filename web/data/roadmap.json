@@ -1,0 +1,62 @@
+{
+  "abilities_audited": 8,
+  "active_provider": "deterministic_fallback",
+  "audit": {
+    "healed_errors_count": 0,
+    "self_use_stats": {
+      "goals": 0,
+      "tool_invocations": 0
+    }
+  },
+  "directives": [
+    {
+      "domain_lobe": "text",
+      "edge_cases": [
+        "empty document",
+        "malformed heading syntax"
+      ],
+      "expected_outputs": [
+        "heading hierarchy and section summary"
+      ],
+      "inputs": [
+        "markdown"
+      ],
+      "name": "markdown_outline",
+      "rationale": "Adds structured document navigation."
+    },
+    {
+      "domain_lobe": "data_science",
+      "edge_cases": [
+        "empty input",
+        "ragged rows"
+      ],
+      "expected_outputs": [
+        "column types, missing counts, row count"
+      ],
+      "inputs": [
+        "rows"
+      ],
+      "name": "csv_profile",
+      "rationale": "Makes tabular data inspection reusable."
+    },
+    {
+      "domain_lobe": "automation",
+      "edge_cases": [
+        "non-object input",
+        "empty requirements"
+      ],
+      "expected_outputs": [
+        "valid flag",
+        "missing keys"
+      ],
+      "inputs": [
+        "config",
+        "required_keys"
+      ],
+      "name": "config_validate",
+      "rationale": "Reduces configuration integration errors."
+    }
+  ],
+  "generated_at": "2026-12-27T21:57:37.379144+00:00",
+  "summary": "Offline coverage-led roadmap"
+}

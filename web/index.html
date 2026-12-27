@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>EvoArchitect Control Room</title>
+    <link rel="stylesheet" href="style.css?v=1">
+    <script defer src="app.js?v=1"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">EVOLUTION CONTROL ROOM</p>
+        <h1>EvoArchitect</h1>
+        <p class="lede">A scientist-architect layer for the EvoCore ability system.</p>
+      </header>
+      <section class="stats" aria-label="System status">
+        <article><span>Active free LLM provider</span><strong id="provider">Loading…</strong></article>
+        <article><span>Synced EvoCore abilities</span><strong id="ability-count">Loading…</strong></article>
+        <article><span>Latest roadmap update</span><strong id="updated">Loading…</strong></article>
+      </section>
+      <section class="panel">
+        <h2>Architectural roadmap</h2>
+        <p id="roadmap-summary">Loading roadmap…</p>
+        <div id="roadmap" class="cards"></div>
+      </section>
+      <section class="panel">
+        <h2>Autonomous directives</h2>
+        <p class="muted">Queued capability proposals and their implementation rationale.</p>
+        <div id="directives" class="cards"></div>
+      </section>
+      <section class="panel planner">
+        <h2>Goal planner</h2>
+        <label for="goal">Describe a task</label>
+        <textarea id="goal" rows="4" placeholder="e.g. Compare two JSON configs and explain the changes"></textarea>
+        <label for="api-key">Optional Gemini API key <span class="muted">(kept in this browser only)</span></label>
+        <div class="key-row">
+          <input id="api-key" type="password" autocomplete="off" placeholder="AIza…">
+          <button id="save-key" class="secondary" type="button">Save locally</button>
+          <button id="clear-key" class="secondary" type="button">Clear</button>
+        </div>
+        <div class="actions">
+          <button id="run-goal" type="button">Plan in browser</button>
+          <button id="issue-goal" class="secondary" type="button">Create cloud directive</button>
+        </div>
+        <pre id="goal-result" role="status" aria-live="polite"></pre>
+        <p class="muted">Browser planning sends the goal to Google AI Studio. Cloud directives create a GitHub issue labeled <code>agent-goal</code>.</p>
+      </section>
+      <footer>State is published from the repository’s scheduled Scientist workflow.</footer>
+    </main>
+  </body>
+</html>

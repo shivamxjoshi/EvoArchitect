@@ -1,0 +1,38 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  background: #0b1020;
+  color: #e8ecf5;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: radial-gradient(ellipse at 10% 0, #162344, #0b1020 52%); }
+main { max-width: 1050px; margin: 0 auto; padding: 48px 24px 36px; }
+header { margin-bottom: 30px; }
+h1 { margin: 4px 0; font-size: clamp(2.5rem, 7vw, 4.5rem); letter-spacing: -0.06em; }
+h2 { margin: 0 0 18px; font-size: 1.25rem; }
+p { line-height: 1.6; }
+.eyebrow { color: #8eafff; font-size: .76rem; font-weight: 700; letter-spacing: .16em; }
+.lede, .muted, footer { color: #9da9c0; }
+.stats, .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+.stats article, .panel, .card { border: 1px solid #293655; border-radius: 14px; background: #10182b; }
+.stats article { display: grid; gap: 10px; padding: 18px; }
+.stats span, .muted { font-size: .88rem; }
+.stats strong { font-size: 1.2rem; }
+.panel { margin-top: 20px; padding: 24px; }
+.card { padding: 16px; }
+.card h3 { margin: 0 0 8px; overflow-wrap: anywhere; }
+.card p { margin: 8px 0; color: #bac4d8; }
+label { display: block; margin: 18px 0 8px; font-weight: 650; }
+textarea, input { width: 100%; padding: 12px; color: inherit; border: 1px solid #394767; border-radius: 8px; background: #0b1020; font: inherit; }
+textarea { resize: vertical; }
+.key-row, .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+.key-row input { flex: 1 1 260px; }
+button { padding: 11px 15px; border: 0; border-radius: 8px; color: #091020; background: #9ab5ff; font: inherit; font-weight: 700; cursor: pointer; }
+button.secondary { color: #dce5ff; border: 1px solid #394767; background: #18233b; }
+button:hover { filter: brightness(1.12); }
+pre { min-height: 24px; white-space: pre-wrap; overflow-wrap: anywhere; color: #c9d5f0; }
+code { color: #b7c8ff; }
+footer { margin-top: 28px; font-size: .82rem; }
+@media (max-width: 560px) { main { padding: 30px 16px; } .panel { padding: 18px; } }
