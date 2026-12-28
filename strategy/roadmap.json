@@ -1,5 +1,5 @@
 {
-  "abilities_audited": 11,
+  "abilities_audited": 12,
   "active_provider": "deterministic_fallback",
   "audit": {
     "healed_errors_count": 0,
@@ -9,6 +9,6 @@
     }
   },
   "directives": [],
-  "generated_at": "2026-12-28T07:56:27.898609+00:00",
+  "generated_at": "2026-12-28T20:28:39.786007+00:00",
   "summary": "Offline coverage-led roadmap"
 }
