@@ -1,5 +1,5 @@
 {
-  "abilities_audited": 10,
+  "abilities_audited": 11,
   "active_provider": "deterministic_fallback",
   "audit": {
     "healed_errors_count": 0,
@@ -8,23 +8,7 @@
       "tool_invocations": 0
     }
   },
-  "directives": [
-    {
-      "domain_lobe": "data_science",
-      "edge_cases": [
-        "empty input",
-        "ragged rows"
-      ],
-      "expected_outputs": [
-        "column types, missing counts, row count"
-      ],
-      "inputs": [
-        "rows"
-      ],
-      "name": "csv_profile",
-      "rationale": "Makes tabular data inspection reusable."
-    }
-  ],
-  "generated_at": "2026-12-27T22:45:01.039468+00:00",
+  "directives": [],
+  "generated_at": "2026-12-28T01:57:24.460958+00:00",
   "summary": "Offline coverage-led roadmap"
 }
