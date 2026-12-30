@@ -375,6 +375,21 @@
       "outcome": "ok",
       "provider": "deterministic_fallback",
       "timestamp": "2026-12-30T11:23:00Z"
+    },
+    {
+      "attempts": 2,
+      "elapsed_seconds": 0.0908,
+      "http_status": 404,
+      "outcome": "error",
+      "provider": "gemini",
+      "timestamp": "2026-12-30T11:27:03Z"
+    },
+    {
+      "attempts": 1,
+      "elapsed_seconds": 12.0153,
+      "outcome": "ok",
+      "provider": "openrouter",
+      "timestamp": "2026-12-30T11:27:16Z"
     }
   ]
 }
