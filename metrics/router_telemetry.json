@@ -317,6 +317,35 @@
       "outcome": "ok",
       "provider": "deterministic_fallback",
       "timestamp": "2026-12-29T21:58:10Z"
+    },
+    {
+      "attempts": 2,
+      "elapsed_seconds": 0.1408,
+      "http_status": 404,
+      "outcome": "error",
+      "provider": "gemini",
+      "timestamp": "2026-12-30T02:26:24Z"
+    },
+    {
+      "attempts": 2,
+      "elapsed_seconds": 0.1361,
+      "http_status": 429,
+      "outcome": "error",
+      "provider": "openrouter",
+      "timestamp": "2026-12-30T02:26:25Z"
+    },
+    {
+      "attempts": 2,
+      "elapsed_seconds": 0.0002,
+      "outcome": "error",
+      "provider": "ollama",
+      "timestamp": "2026-12-30T02:26:25Z"
+    },
+    {
+      "attempts": 1,
+      "outcome": "ok",
+      "provider": "deterministic_fallback",
+      "timestamp": "2026-12-30T02:26:25Z"
     }
   ]
 }
