@@ -1,6 +1,6 @@
 {
   "abilities_audited": 12,
-  "active_provider": "openrouter",
+  "active_provider": "deterministic_fallback",
   "audit": {
     "healed_errors_count": 0,
     "self_use_stats": {
@@ -9,6 +9,6 @@
     }
   },
   "directives": [],
-  "generated_at": "2026-12-30T11:27:16.036357+00:00",
-  "summary": "Fallback roadmap: model response was not structured JSON."
+  "generated_at": "2026-12-30T18:52:21.468971+00:00",
+  "summary": "Offline coverage-led roadmap"
 }

@@ -390,6 +390,35 @@
       "outcome": "ok",
       "provider": "openrouter",
       "timestamp": "2026-12-30T11:27:16Z"
+    },
+    {
+      "attempts": 2,
+      "elapsed_seconds": 0.1111,
+      "http_status": 404,
+      "outcome": "error",
+      "provider": "gemini",
+      "timestamp": "2026-12-30T18:52:20Z"
+    },
+    {
+      "attempts": 2,
+      "elapsed_seconds": 0.1333,
+      "http_status": 429,
+      "outcome": "error",
+      "provider": "openrouter",
+      "timestamp": "2026-12-30T18:52:21Z"
+    },
+    {
+      "attempts": 2,
+      "elapsed_seconds": 0.0005,
+      "outcome": "error",
+      "provider": "ollama",
+      "timestamp": "2026-12-30T18:52:21Z"
+    },
+    {
+      "attempts": 1,
+      "outcome": "ok",
+      "provider": "deterministic_fallback",
+      "timestamp": "2026-12-30T18:52:21Z"
     }
   ]
 }
